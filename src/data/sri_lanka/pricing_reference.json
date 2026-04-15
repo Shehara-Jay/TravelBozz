@@ -1,0 +1,50 @@
+[
+  {
+    "category": "tuk_tuk",
+    "unit": "per_km",
+    "currency": "LKR",
+    "reference_range": [100, 140],
+    "note": "Higher quotes are common in tourist-heavy areas.",
+    "warning_level": "high"
+  },
+  {
+    "category": "local_meal",
+    "unit": "per_person",
+    "currency": "LKR",
+    "reference_range": [800, 1800],
+    "note": "Prices vary by city and venue style.",
+    "warning_level": "low"
+  },
+  {
+    "category": "tourist_restaurant_meal",
+    "unit": "per_person",
+    "currency": "LKR",
+    "reference_range": [2000, 5000],
+    "note": "Coastal and high-demand tourist zones may trend higher.",
+    "warning_level": "medium"
+  },
+  {
+    "category": "coffee_or_snack",
+    "unit": "per_person",
+    "currency": "LKR",
+    "reference_range": [500, 1500],
+    "note": "Cafe pricing varies widely.",
+    "warning_level": "low"
+  },
+  {
+    "category": "bottled_water",
+    "unit": "standard_small_bottle",
+    "currency": "LKR",
+    "reference_range": [100, 250],
+    "note": "Convenience stores and tourist venues may differ.",
+    "warning_level": "low"
+  },
+  {
+    "category": "private_transfer_day_note",
+    "unit": "note",
+    "currency": "LKR",
+    "reference_range": [0, 0],
+    "note": "Private transfer pricing varies heavily by route, vehicle type, and season. Show as quote-based, not fixed.",
+    "warning_level": "medium"
+  }
+]

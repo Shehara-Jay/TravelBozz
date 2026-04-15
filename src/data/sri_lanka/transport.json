@@ -1,0 +1,92 @@
+[
+  {
+    "from": "Colombo",
+    "to": "Negombo",
+    "primary_mode": "road",
+    "typical_duration_hours": 0.5,
+    "comfort_level": "easy",
+    "booking_note": "Good first or last leg after airport arrival.",
+    "planner_note": "Useful for airport recovery stays."
+  },
+  {
+    "from": "Colombo",
+    "to": "Kandy",
+    "primary_mode": "train_or_road",
+    "typical_duration_hours": 3.0,
+    "comfort_level": "moderate",
+    "booking_note": "Train is popular; reserve seats early when possible.",
+    "planner_note": "Strong cultural connector from the capital."
+  },
+  {
+    "from": "Kandy",
+    "to": "Ella",
+    "primary_mode": "train",
+    "typical_duration_hours": 6.5,
+    "comfort_level": "scenic_but_long",
+    "booking_note": "Popular scenic train route; reserve early if possible.",
+    "planner_note": "Do not schedule too many activities on the same day."
+  },
+  {
+    "from": "Colombo",
+    "to": "Galle",
+    "primary_mode": "train_or_road",
+    "typical_duration_hours": 2.5,
+    "comfort_level": "easy",
+    "booking_note": "Good southern route entry point.",
+    "planner_note": "Pairs well with Mirissa."
+  },
+  {
+    "from": "Galle",
+    "to": "Mirissa",
+    "primary_mode": "road",
+    "typical_duration_hours": 1.0,
+    "comfort_level": "easy",
+    "booking_note": "Short southern coastal leg.",
+    "planner_note": "Good for beach-focused itineraries."
+  },
+  {
+    "from": "Kandy",
+    "to": "Sigiriya",
+    "primary_mode": "road",
+    "typical_duration_hours": 2.5,
+    "comfort_level": "moderate",
+    "booking_note": "Usually done by car or van.",
+    "planner_note": "Works well in culture-focused trips."
+  },
+  {
+    "from": "Colombo",
+    "to": "Sigiriya",
+    "primary_mode": "road",
+    "typical_duration_hours": 4.5,
+    "comfort_level": "long",
+    "booking_note": "Better with an early departure.",
+    "planner_note": "Avoid packing too much into the same day."
+  },
+  {
+    "from": "Ella",
+    "to": "Yala",
+    "primary_mode": "road",
+    "typical_duration_hours": 2.5,
+    "comfort_level": "moderate",
+    "booking_note": "Usually arranged by private transfer or driver.",
+    "planner_note": "Works well before a safari overnight."
+  },
+  {
+    "from": "Mirissa",
+    "to": "Yala",
+    "primary_mode": "road",
+    "typical_duration_hours": 3.0,
+    "comfort_level": "moderate",
+    "booking_note": "Best planned as a transfer day.",
+    "planner_note": "Useful for beach + wildlife combinations."
+  },
+  {
+    "from": "Negombo",
+    "to": "Kandy",
+    "primary_mode": "road",
+    "typical_duration_hours": 3.0,
+    "comfort_level": "moderate",
+    "booking_note": "Common first inland route after arrival.",
+    "planner_note": "Good for starting hill-country or culture trips."
+  }
+]

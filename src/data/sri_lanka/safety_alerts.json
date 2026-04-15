@@ -1,0 +1,37 @@
+[
+  {
+    "context": "airport_arrival",
+    "risk_type": "unofficial_transport_offer",
+    "warning": "Ignore unsolicited ride offers outside official channels.",
+    "what_to_say": "No thanks, I already have transport arranged.",
+    "severity": "medium"
+  },
+  {
+    "context": "tourist_market_area",
+    "risk_type": "overpricing",
+    "warning": "Some vendors may start with inflated prices for tourists.",
+    "what_to_say": "Thanks, I am comparing a few places first.",
+    "severity": "medium"
+  },
+  {
+    "context": "spice_garden_stop",
+    "risk_type": "forced_sales_pressure",
+    "warning": "Some stops may pressure visitors into expensive purchases.",
+    "what_to_say": "No thank you, I am not buying today.",
+    "severity": "high"
+  },
+  {
+    "context": "gem_or_jewelry_stop",
+    "risk_type": "overpriced_shopping",
+    "warning": "Do not make rushed high-value purchases without independent verification.",
+    "what_to_say": "I never buy jewelry without checking other places first.",
+    "severity": "high"
+  },
+  {
+    "context": "city_street_approach",
+    "risk_type": "fake_guide_or_pushy_helper",
+    "warning": "Be cautious with strangers insisting they must guide you somewhere.",
+    "what_to_say": "No thanks, I am fine.",
+    "severity": "medium"
+  }
+]

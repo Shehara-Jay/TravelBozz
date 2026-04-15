@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Colombo",
+    "region": "Western",
+    "tags": ["city", "food"],
+    "ideal_stay_days": 1,
+    "pace": "fast",
+    "best_for": ["city", "food"],
+    "nearby_next_stops": ["Negombo", "Kandy", "Galle"],
+    "highlights": ["Gangaramaya Temple", "Galle Face Green", "Pettah Market"],
+    "activities": [
+      "Visit Gangaramaya Temple",
+      "Walk along Galle Face Green",
+      "Explore Pettah Market"
+    ],
+    "notes": "Main arrival city. Usually a short stay before heading inland or south."
+  },
+  {
+    "name": "Negombo",
+    "region": "Western",
+    "tags": ["beach", "relaxed"],
+    "ideal_stay_days": 1,
+    "pace": "slow",
+    "best_for": ["beach", "arrival"],
+    "nearby_next_stops": ["Colombo", "Kandy"],
+    "highlights": ["Negombo Beach", "Lagoon", "Fish Market"],
+    "activities": [
+      "Relax on Negombo Beach",
+      "Visit the fish market",
+      "Take a lagoon ride"
+    ],
+    "notes": "Popular first-night stop near the airport after arrival."
+  },
+  {
+    "name": "Kandy",
+    "region": "Central",
+    "tags": ["culture", "city"],
+    "ideal_stay_days": 2,
+    "pace": "medium",
+    "best_for": ["culture"],
+    "nearby_next_stops": ["Sigiriya", "Ella", "Nuwara Eliya"],
+    "highlights": ["Temple of the Tooth", "Kandy Lake", "Cultural Dance Show"],
+    "activities": [
+      "Visit the Temple of the Tooth",
+      "Walk around Kandy Lake"
+    ],
+    "secondary_activities": [
+      "Watch a cultural dance show",
+      "Enjoy a relaxed city evening"
+    ],
+    "notes": "Cultural capital of Sri Lanka."
+  },
+  {
+    "name": "Sigiriya",
+    "region": "Central",
+    "tags": ["culture", "nature"],
+    "ideal_stay_days": 2,
+    "pace": "medium",
+    "best_for": ["culture", "history"],
+    "nearby_next_stops": ["Kandy", "Dambulla"],
+    "highlights": ["Sigiriya Rock Fortress", "Pidurangala Rock", "Village Tours"],
+    "activities": [
+      "Climb Sigiriya Rock Fortress",
+      "Visit Pidurangala Rock"
+    ],
+    "secondary_activities": [
+      "Explore nearby villages",
+      "Enjoy a slower cultural afternoon"
+    ],
+    "notes": "Iconic UNESCO site and a major highlight for first-time visitors."
+  },
+  {
+    "name": "Dambulla",
+    "region": "Central",
+    "tags": ["culture"],
+    "ideal_stay_days": 1,
+    "pace": "fast",
+    "best_for": ["culture"],
+    "nearby_next_stops": ["Sigiriya", "Kandy"],
+    "highlights": ["Dambulla Cave Temple"],
+    "activities": [
+      "Visit Dambulla Cave Temple"
+    ],
+    "notes": "Often visited together with Sigiriya."
+  },
+  {
+    "name": "Nuwara Eliya",
+    "region": "Central Highlands",
+    "tags": ["nature", "scenic"],
+    "ideal_stay_days": 1,
+    "pace": "slow",
+    "best_for": ["scenic"],
+    "nearby_next_stops": ["Kandy", "Ella"],
+    "highlights": ["Tea Plantations", "Gregory Lake", "Waterfalls"],
+    "activities": [
+      "Visit a tea plantation",
+      "Walk around Gregory Lake",
+      "See nearby waterfalls"
+    ],
+    "notes": "Cool climate hill-country stop."
+  },
+  {
+    "name": "Ella",
+    "region": "Uva",
+    "tags": ["scenic", "nature"],
+    "ideal_stay_days": 2,
+    "pace": "slow",
+    "best_for": ["scenic", "nature"],
+    "nearby_next_stops": ["Yala", "Nuwara Eliya"],
+    "highlights": ["Nine Arches Bridge", "Little Adam’s Peak", "Ella Rock"],
+    "activities": [
+      "Visit Nine Arches Bridge",
+      "Hike Little Adam’s Peak"
+    ],
+    "secondary_activities": [
+      "Explore Ella Rock",
+      "Enjoy a relaxed town walk"
+    ],
+    "notes": "Famous for scenic train journeys and a relaxed vibe."
+  },
+  {
+    "name": "Yala",
+    "region": "Southern",
+    "tags": ["wildlife", "nature"],
+    "ideal_stay_days": 1,
+    "pace": "fast",
+    "best_for": ["wildlife"],
+    "nearby_next_stops": ["Ella", "Mirissa"],
+    "highlights": ["Yala National Park Safari"],
+    "activities": [
+      "Go on a safari in Yala National Park"
+    ],
+    "notes": "Best for wildlife-focused trips."
+  },
+  {
+    "name": "Galle",
+    "region": "Southern",
+    "tags": ["beach", "culture"],
+    "ideal_stay_days": 1,
+    "pace": "medium",
+    "best_for": ["culture", "beach"],
+    "nearby_next_stops": ["Mirissa", "Colombo"],
+    "highlights": ["Galle Fort", "Dutch Architecture", "Lighthouse"],
+    "activities": [
+      "Walk through Galle Fort",
+      "Visit the lighthouse",
+      "Explore old streets and cafes"
+    ],
+    "notes": "Historic coastal city."
+  },
+  {
+    "name": "Mirissa",
+    "region": "Southern",
+    "tags": ["beach", "relaxed"],
+    "ideal_stay_days": 2,
+    "pace": "slow",
+    "best_for": ["beach"],
+    "nearby_next_stops": ["Galle", "Yala"],
+    "highlights": ["Beach", "Whale Watching", "Coconut Tree Hill"],
+    "activities": [
+      "Relax on the beach",
+      "Visit Coconut Tree Hill"
+    ],
+    "secondary_activities": [
+      "Go whale watching",
+      "Enjoy a slow sunset by the sea"
+    ],
+    "notes": "Top beach destination for tourists."
+  }
+]

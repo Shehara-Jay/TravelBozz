@@ -1,0 +1,45 @@
+{
+  "country": "Sri Lanka",
+  "primary_airport": {
+    "name": "Bandaranaike International Airport",
+    "code": "CMB",
+    "city": "Katunayake"
+  },
+  "visa": {
+    "official_check_required": true,
+    "notes": [
+      "Check Sri Lanka Immigration official website before travel.",
+      "Use only the official ETA process and payment flow."
+    ],
+    "official_source_label": "Sri Lanka Immigration"
+  },
+  "airport_transport": {
+    "recommended_options": [
+      "official airport taxi counter",
+      "pre-arranged hotel pickup",
+      "trusted app-based taxi if available"
+    ],
+    "notes": [
+      "Prefer official counters or pre-arranged rides after arrival.",
+      "Confirm fare logic before departure if the ride is not clearly metered."
+    ]
+  },
+  "sim_cards": {
+    "buy_at_airport": true,
+    "notes": [
+      "Buy from official telecom counters at the airport when possible.",
+      "Keep passport ready if registration is required."
+    ]
+  },
+  "money": {
+    "notes": [
+      "Exchange only through reliable counters or use trusted ATMs.",
+      "Check current exchange rates before travel."
+    ]
+  },
+  "arrival_tips": [
+    "Keep your first hotel address ready before leaving the airport.",
+    "Avoid accepting random unsolicited transport offers outside official areas.",
+    "Get a working SIM or internet connection early."
+  ]
+}
